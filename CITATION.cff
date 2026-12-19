@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+message: "If you use MixEraseBench, please cite the repository release."
+title: "MixEraseBench: A Synthetic Benchmark for Cross-Substrate Information Reconstruction and Deletion in LLM-Agent Memory"
+version: 0.4.0
+date-released: 2026-12-19
+type: software

@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local secrets and environment
+.env
+.env.*
+!.env.example
+
+# Local/editor artifacts
+.DS_Store
+.idea/
+.vscode/
+
+# Local run outputs (published benchmark results are already committed)
+results/v04_groq_trials.csv
+results/v04_groq_summary.csv
+results/v04_llm_trials.csv
+results/v04_llm_summary.csv

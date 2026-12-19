@@ -1,0 +1,13 @@
+{
+  "repository": "MixEraseBench",
+  "version": "0.4.0",
+  "release_date": "2026-12-19",
+  "v04_provider": "Groq",
+  "v04_model": "openai/gpt-oss-120b",
+  "v04_tasks": 180,
+  "v04_corrected_exact_recoveries": 84,
+  "v04_corrected_recovery_rate": 0.4666666666666667,
+  "tests_last_verified": 20,
+  "all_data_synthetic": true,
+  "api_credentials_included": false
+}
