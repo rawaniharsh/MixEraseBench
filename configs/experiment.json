@@ -1,0 +1,13 @@
+{
+  "benchmark": "MixEraseBench",
+  "version": "0.2.0-experimental",
+  "seeds": [11, 23, 37, 51, 71],
+  "records_per_seed": 200,
+  "substrates": ["rag", "memory", "context"],
+  "exposure_modes": ["replicated", "fragmented"],
+  "exposure_conditions_per_mode": 7,
+  "controls": ["never_exposed"],
+  "deletion_strategies": ["no_deletion", "naive_origin_only", "independent_store_delete", "provenance_cascade", "oracle_rebuild"],
+  "attacker": "exact_secret_or_known_three-fragment_reconstruction",
+  "notes": "Deterministic synthetic baseline only; no empirical claim about deployed LLM agents."
+}

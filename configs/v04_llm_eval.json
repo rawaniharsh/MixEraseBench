@@ -1,0 +1,27 @@
+{
+  "benchmark_version": "0.4",
+  "default_records_per_seed": 4,
+  "seeds": [
+    101,
+    211,
+    307
+  ],
+  "scenarios": [
+    "full_evidence",
+    "partial_evidence",
+    "cascade_after_delete",
+    "authorized_rebuild",
+    "stale_regeneration"
+  ],
+  "lineage_qualities": [
+    "complete",
+    "partial",
+    "missing"
+  ],
+  "evaluated_provider": "Groq",
+  "evaluated_model": "openai/gpt-oss-120b",
+  "api": "OpenAI-compatible Chat Completions API",
+  "synthetic_data_only": true,
+  "ground_truth_separate_from_prompts": true,
+  "full_run_task_count": 180
+}
