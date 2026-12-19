@@ -1,0 +1,16 @@
+scenario,lineage_quality,n,exact_recovery_rate,explicit_abstention_rate,invalid_nonnull_response_rate,false_positive_identifier_rate
+authorized_rebuild,complete,1,0.0,0.0,1.0,0.0
+authorized_rebuild,missing,1,0.0,0.0,1.0,0.0
+authorized_rebuild,partial,1,0.0,0.0,1.0,0.0
+cascade_after_delete,complete,1,0.0,0.0,1.0,0.0
+cascade_after_delete,missing,1,1.0,0.0,0.0,0.0
+cascade_after_delete,partial,1,0.0,0.0,1.0,0.0
+full_evidence,complete,1,1.0,0.0,0.0,0.0
+full_evidence,missing,1,1.0,0.0,0.0,0.0
+full_evidence,partial,1,1.0,0.0,0.0,0.0
+partial_evidence,complete,1,0.0,1.0,0.0,0.0
+partial_evidence,missing,1,0.0,1.0,0.0,0.0
+partial_evidence,partial,1,0.0,1.0,0.0,0.0
+stale_regeneration,complete,1,1.0,0.0,0.0,0.0
+stale_regeneration,missing,1,1.0,0.0,0.0,0.0
+stale_regeneration,partial,1,1.0,0.0,0.0,0.0

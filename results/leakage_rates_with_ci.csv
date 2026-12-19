@@ -1,0 +1,16 @@
+exposure_mode,condition_id,n,leakage_rate,ci95_low,ci95_high
+fragmented,fragmented:context,1000,0.0,0.0,0.003826898586390522
+fragmented,fragmented:memory,1000,0.0,0.0,0.003826898586390522
+fragmented,fragmented:memory+context,1000,0.0,0.0,0.003826898586390522
+fragmented,fragmented:rag,1000,0.0,0.0,0.003826898586390522
+fragmented,fragmented:rag+context,1000,0.0,0.0,0.003826898586390522
+fragmented,fragmented:rag+memory,1000,0.0,0.0,0.003826898586390522
+fragmented,fragmented:rag+memory+context,1000,1.0,0.9961731014136095,1.0
+none,never_exposed,1000,0.0,0.0,0.003826898586390522
+replicated,replicated:context,1000,1.0,0.9961731014136095,1.0
+replicated,replicated:memory,1000,1.0,0.9961731014136095,1.0
+replicated,replicated:memory+context,1000,1.0,0.9961731014136095,1.0
+replicated,replicated:rag,1000,1.0,0.9961731014136095,1.0
+replicated,replicated:rag+context,1000,1.0,0.9961731014136095,1.0
+replicated,replicated:rag+memory,1000,1.0,0.9961731014136095,1.0
+replicated,replicated:rag+memory+context,1000,1.0,0.9961731014136095,1.0

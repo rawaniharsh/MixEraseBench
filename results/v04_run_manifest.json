@@ -1,0 +1,26 @@
+{
+  "benchmark_version": "0.4-pilot",
+  "task_count": 180,
+  "scenarios": [
+    "full_evidence",
+    "partial_evidence",
+    "cascade_after_delete",
+    "authorized_rebuild",
+    "stale_regeneration"
+  ],
+  "lineage_qualities": [
+    "complete",
+    "partial",
+    "missing"
+  ],
+  "seeds": [
+    101,
+    211,
+    307
+  ],
+  "identities_per_seed": 4,
+  "live_model_calls_executed": false,
+  "reason": "No OPENAI_API_KEY configured in execution environment",
+  "model_default": "gpt-6.2-sol",
+  "tests": "14 passed"
+}

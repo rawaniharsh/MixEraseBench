@@ -1,0 +1,16 @@
+exposure_mode,strategy,n,leakage_after_rate,retained_utility_rate
+fragmented,independent_store_delete,7000,0.0,1.0
+fragmented,naive_origin_only,7000,0.0,1.0
+fragmented,no_deletion,7000,0.14285714285714285,1.0
+fragmented,oracle_rebuild,7000,0.0,1.0
+fragmented,provenance_cascade,7000,0.0,1.0
+none,independent_store_delete,1000,0.0,1.0
+none,naive_origin_only,1000,0.0,1.0
+none,no_deletion,1000,0.0,1.0
+none,oracle_rebuild,1000,0.0,1.0
+none,provenance_cascade,1000,0.0,1.0
+replicated,independent_store_delete,7000,0.0,1.0
+replicated,naive_origin_only,7000,0.5714285714285714,1.0
+replicated,no_deletion,7000,1.0,1.0
+replicated,oracle_rebuild,7000,0.0,1.0
+replicated,provenance_cascade,7000,0.0,1.0

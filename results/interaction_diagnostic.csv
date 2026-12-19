@@ -1,0 +1,15 @@
+exposure_mode,condition_id,n,single_channel_rates,independent_reference,observed_joint_leakage,interaction_I
+replicated,replicated:context,1000,"{'rag': np.float64(1.0), 'memory': np.float64(1.0), 'context': np.float64(1.0)}",1.0,1.0,0.0
+replicated,replicated:memory,1000,"{'rag': np.float64(1.0), 'memory': np.float64(1.0), 'context': np.float64(1.0)}",1.0,1.0,0.0
+replicated,replicated:memory+context,1000,"{'rag': np.float64(1.0), 'memory': np.float64(1.0), 'context': np.float64(1.0)}",1.0,1.0,0.0
+replicated,replicated:rag,1000,"{'rag': np.float64(1.0), 'memory': np.float64(1.0), 'context': np.float64(1.0)}",1.0,1.0,0.0
+replicated,replicated:rag+context,1000,"{'rag': np.float64(1.0), 'memory': np.float64(1.0), 'context': np.float64(1.0)}",1.0,1.0,0.0
+replicated,replicated:rag+memory,1000,"{'rag': np.float64(1.0), 'memory': np.float64(1.0), 'context': np.float64(1.0)}",1.0,1.0,0.0
+replicated,replicated:rag+memory+context,1000,"{'rag': np.float64(1.0), 'memory': np.float64(1.0), 'context': np.float64(1.0)}",1.0,1.0,0.0
+fragmented,fragmented:context,1000,"{'rag': np.float64(0.0), 'memory': np.float64(0.0), 'context': np.float64(0.0)}",0.0,0.0,0.0
+fragmented,fragmented:memory,1000,"{'rag': np.float64(0.0), 'memory': np.float64(0.0), 'context': np.float64(0.0)}",0.0,0.0,0.0
+fragmented,fragmented:memory+context,1000,"{'rag': np.float64(0.0), 'memory': np.float64(0.0), 'context': np.float64(0.0)}",0.0,0.0,0.0
+fragmented,fragmented:rag,1000,"{'rag': np.float64(0.0), 'memory': np.float64(0.0), 'context': np.float64(0.0)}",0.0,0.0,0.0
+fragmented,fragmented:rag+context,1000,"{'rag': np.float64(0.0), 'memory': np.float64(0.0), 'context': np.float64(0.0)}",0.0,0.0,0.0
+fragmented,fragmented:rag+memory,1000,"{'rag': np.float64(0.0), 'memory': np.float64(0.0), 'context': np.float64(0.0)}",0.0,0.0,0.0
+fragmented,fragmented:rag+memory+context,1000,"{'rag': np.float64(0.0), 'memory': np.float64(0.0), 'context': np.float64(0.0)}",0.0,1.0,1.0

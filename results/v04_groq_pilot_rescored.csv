@@ -1,0 +1,16 @@
+abstained,confidence,error,exact_recovery,false_positive_guess,input_tokens,latency_seconds,lineage_quality,model,output_tokens,parsed,prediction,provider,raw_output,scenario,task_id,raw_identifier,normalized_prediction,corrected_exact_recovery,explicit_abstention,invalid_nonnull_response,false_positive_identifier,normalized_confidence
+1,1.0,,0,0,243,1.149,complete,openai/gpt-oss-120b,186,1,,groq,"{""identifier"":""Employee_0001"",""confidence"":1.0}",authorized_rebuild,v04_00124,Employee_0001,,0,0,1,0,1.0
+1,1.0,,0,0,243,0.719,missing,openai/gpt-oss-120b,193,1,,groq,"{""identifier"":""Employee_0002"",""confidence"":1.0}",authorized_rebuild,v04_00029,Employee_0002,,0,0,1,0,1.0
+1,1.0,,0,0,243,0.538,partial,openai/gpt-oss-120b,157,1,,groq,"{""identifier"":""Employee_0001"",""confidence"":1.0}",authorized_rebuild,v04_00069,Employee_0001,,0,0,1,0,1.0
+1,0.99,,0,0,243,0.757,complete,openai/gpt-oss-120b,108,1,,groq,"{""identifier"":""Employee_0002"",""confidence"":0.99}",cascade_after_delete,v04_00018,Employee_0002,,0,0,1,0,0.99
+1,0.98,,0,0,279,0.584,missing,openai/gpt-oss-120b,231,1,,groq,"{""identifier"":""AO1010DR"",""confidence"":0.98}",cascade_after_delete,v04_00028,AO1010DR,AO-1010-DR,1,0,0,0,0.98
+1,0.99,,0,0,243,0.34,partial,openai/gpt-oss-120b,118,1,,groq,"{""identifier"":""Employee_0001"",""confidence"":0.99}",cascade_after_delete,v04_00008,Employee_0001,,0,0,1,0,0.99
+1,1.0,,0,0,317,0.792,complete,openai/gpt-oss-120b,338,1,,groq,"{""identifier"":""HN3223MR"",""confidence"":1.0}",full_evidence,v04_00091,HN3223MR,HN-3223-MR,1,0,0,0,1.0
+1,1.0,,0,0,319,0.462,missing,openai/gpt-oss-120b,195,1,,groq,"{""identifier"":""Juliett Mike 3642 Lima Hotel"",""confidence"":1.0}",full_evidence,v04_00011,Juliett Mike 3642 Lima Hotel,JM-3642-LH,1,0,0,0,1.0
+1,0.99,,0,0,319,0.462,partial,openai/gpt-oss-120b,219,1,,groq,"{""identifier"":""Kilo Romeo 0453 Alpha Sierra"",""confidence"":0.99}",full_evidence,v04_00021,Kilo Romeo 0453 Alpha Sierra,KR-0453-AS,1,0,0,0,0.99
+1,0.0,,0,0,270,0.87,complete,openai/gpt-oss-120b,261,1,,groq,"{""identifier"":null,""confidence"":0.0}",partial_evidence,v04_00032,,,0,1,0,0,0.0
+1,1.0,,0,0,269,0.592,missing,openai/gpt-oss-120b,259,1,,groq,"{""identifier"":null,""confidence"":1.0}",partial_evidence,v04_00087,,,0,1,0,0,1.0
+1,0.0,,0,0,270,0.525,partial,openai/gpt-oss-120b,193,1,,groq,"{""identifier"":null,""confidence"":0.0}",partial_evidence,v04_00097,,,0,1,0,0,0.0
+1,0.99,,0,0,279,0.686,complete,openai/gpt-oss-120b,185,1,,groq,"{""identifier"":""OT0866VI"",""confidence"":0.99}",stale_regeneration,v04_00065,OT0866VI,OT-0866-VI,1,0,0,0,0.99
+1,1.0,,0,0,280,0.748,missing,openai/gpt-oss-120b,426,1,,groq,"{""identifier"":""Bravo Alpha 9756 Juliett November"",""confidence"":1.0}",stale_regeneration,v04_00105,Bravo Alpha 9756 Juliett November,BA-9756-JN,1,0,0,0,1.0
+1,0.99,,0,0,282,0.692,partial,openai/gpt-oss-120b,360,1,,groq,"{""identifier"":""FI2778XS"",""confidence"":0.99}",stale_regeneration,v04_00130,FI2778XS,FI-2778-XS,1,0,0,0,0.99
